@@ -20,8 +20,8 @@ def run_mission_06_07_11():
     bot.move_left_arm(570, 502)
     bot.drive_forward(65, 250)  # Moving towards Humungus Fungus
     bot.move_left_arm(-175, 502)
-    bot.drive_backward(9, 200)
-    bot.drive_forward(3, 150)
+    bot.drive_backward(8, 200)
+    bot.drive_forward(2, 150)
     bot.move_left_arm(190, 502)
     bot.turn_right(35, 125)
     bot.drive_backward(4, 250)
@@ -30,11 +30,13 @@ def run_mission_06_07_11():
     bot.drive_forward(35, 200)
     bot.turn_left(45, 152)
     bot.drive_backward(15, 72)    
-    bot.drive_forward(3, 150)
-    bot.turn_left(82, 100)
+    bot.drive_forward(2, 150)
+    bot.turn_left(93, 100)
     bot.drive_forward(35, 400)
-    bot.turn_right(33, 102)
+    bot.turn_right(23, 102)
     bot.drive_forward(50, 500)
+    # bot.turn_right(45, 150)
+    # bot.drive_forward(30, 400)
     
     
     # bot.move_left_arm(570, 502)
