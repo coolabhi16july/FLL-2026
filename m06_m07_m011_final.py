@@ -31,10 +31,10 @@ def run_mission_06_07_11():
     bot.turn_left(45, 152)
     bot.drive_backward(15, 72)    
     bot.drive_forward(3, 150)
-    bot.turn_left(95, 100)
-    bot.drive_forward(90, 400)
-    # bot.turn_right(45, 102)
-    # bot.drive_forward(50, 500)
+    bot.turn_left(82, 100)
+    bot.drive_forward(35, 400)
+    bot.turn_right(33, 102)
+    bot.drive_forward(50, 500)
     
     
     # bot.move_left_arm(570, 502)
