@@ -43,7 +43,7 @@ def run_mission_05_08_15():
     bot.turn_right(17.5, 200)
     bot.drive_forward(35, 400)
     bot.turn_right(20, 200)
-    bot.drive_forward(70, 500)
+    bot.drive_forward(70, 500)#
     
     try:
         print("[Mission 05_15] Complete")
