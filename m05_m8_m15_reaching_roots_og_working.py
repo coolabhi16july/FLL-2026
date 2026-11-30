@@ -33,17 +33,21 @@ def run_mission_05_08_15():
     bot.drive_backward(5, 100)
     bot.turn_right(71, 150)
     bot.drive_forward(28 , 200)
-    bot.turn_left(105, 150)# angling the robot o the garbage hatch and the skyroof
+    bot.turn_left(105, 150)# angling the robot to the garbage hatch and the skyroof
     bot.move_right_arm(-315, 300)
     bot.turn_left(7.5, 150)
-    bot.drive_forward(2, 150)
+    #bot.drive_forward(2, 150)
     bot.move_right_arm(-60, 100)
-    bot.move_right_arm(300, 300)
+    bot.move_right_arm(125, 50)
     wait(1000)
-    bot.turn_right(17.5, 200)
-    bot.drive_forward(35, 400)
-    bot.turn_right(20, 200)
-    bot.drive_forward(70, 500)#
+    bot.move_right_arm(-100, 50)
+    #wait(1500)
+    bot.drive_backward(10, 100)
+    bot.turn_right(18, 100)
+    bot.move_right_arm(200, 200)
+    bot.drive_forward(25, 400)
+    bot.turn_right(35, 200)
+    bot.drive_forward(70, 500)
     
     try:
         print("[Mission 05_15] Complete")
