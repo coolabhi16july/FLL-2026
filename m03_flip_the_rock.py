@@ -18,8 +18,11 @@ def run_mission_03():
 
             # TODO: implement real sequence
     
-    bot.drive_forward(50, 300)
-    bot.drive_backward(50, 250)#mission 3 ends
+    bot.drive_forward(50, 400)
+    bot.drive_backward(10, 100)
+    bot.drive_forward(10, 500)
+    bot.drive_backward(50, 400)
+    #mission 3 ends
     try:
         print("[Mission 03 Part 2] Complete")
         bot.hub.speaker.beep(frequency=1000, duration=200)
